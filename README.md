@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0088-merge-sorted-array) |
+| [0118-pascals-triangle](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0118-pascals-triangle) |
 | [0349-intersection-of-two-arrays](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0349-intersection-of-two-arrays) |
 | [1390-four-divisors](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/1390-four-divisors) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -62,4 +63,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/3411-maximum-subarray-with-equal-products) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0118-pascals-triangle](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0118-pascals-triangle) |
 <!---LeetCode Topics End-->
