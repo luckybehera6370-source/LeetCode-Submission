@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0001-two-sum) |
 | [0088-merge-sorted-array](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0119-pascals-triangle-ii) |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0001-two-sum) |
 | [0202-happy-number](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0349-intersection-of-two-arrays) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/3005-count-elements-with-maximum-frequency) |
