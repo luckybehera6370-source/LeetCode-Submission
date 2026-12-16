@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0001-two-sum) |
+| [0078-subsets](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0119-pascals-triangle-ii) |
@@ -84,4 +85,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3005-count-elements-with-maximum-frequency](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/3005-count-elements-with-maximum-frequency) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
