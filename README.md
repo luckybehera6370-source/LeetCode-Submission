@@ -93,4 +93,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0078-subsets) |
+## Database
+|  |
+| ------- |
+| [0595-big-countries](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
