@@ -100,4 +100,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0595-big-countries](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0595-big-countries) |
 | [1148-article-views-i](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/1148-article-views-i) |
+| [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 <!---LeetCode Topics End-->
