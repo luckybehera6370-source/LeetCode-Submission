@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0539-minimum-time-difference](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0539-minimum-time-difference) |
 | [1390-four-divisors](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/1390-four-divisors) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Hash Table
@@ -104,4 +105,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0595-big-countries](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0595-big-countries) |
 | [1148-article-views-i](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/1148-article-views-i) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
