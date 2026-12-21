@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0202-happy-number) |
 | [0539-minimum-time-difference](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0539-minimum-time-difference) |
 | [1390-four-divisors](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/1390-four-divisors) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0119-pascals-triangle-ii) |
 ## Counting
@@ -113,4 +115,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
