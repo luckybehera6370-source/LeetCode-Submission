@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2315-count-asterisks](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/2315-count-asterisks) |
 | [3884-first-matching-character-from-both-ends](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
