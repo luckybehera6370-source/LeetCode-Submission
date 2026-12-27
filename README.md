@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0148-sort-list) |
 | [0202-happy-number](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0349-intersection-of-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0148-sort-list) |
 | [0349-intersection-of-two-arrays](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0349-intersection-of-two-arrays) |
 | [0539-minimum-time-difference](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0539-minimum-time-difference) |
 ## Math
@@ -126,4 +128,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/3894-traffic-signal-color) |
+## Linked List
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0148-sort-list) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0148-sort-list) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
