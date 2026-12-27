@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0539-minimum-time-difference](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0539-minimum-time-difference) |
 | [1390-four-divisors](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/1390-four-divisors) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3894-traffic-signal-color](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/3894-traffic-signal-color) |
 ## Prime Factorization
 |  |
 | ------- |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2315-count-asterisks](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/2315-count-asterisks) |
 | [3884-first-matching-character-from-both-ends](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -120,4 +122,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0070-climbing-stairs) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
