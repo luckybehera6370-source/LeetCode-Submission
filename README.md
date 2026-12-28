@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0119-pascals-triangle-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0349-intersection-of-two-arrays) |
 | [0539-minimum-time-difference](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0539-minimum-time-difference) |
+| [0896-monotonic-array](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0896-monotonic-array) |
 | [1390-four-divisors](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/1390-four-divisors) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
