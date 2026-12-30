@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0202-happy-number) |
 | [0539-minimum-time-difference](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0539-minimum-time-difference) |
 | [1390-four-divisors](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/1390-four-divisors) |
+| [2235-add-two-integers](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/2235-add-two-integers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3894-traffic-signal-color](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/3894-traffic-signal-color) |
 ## Prime Factorization
