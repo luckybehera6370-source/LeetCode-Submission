@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0001-two-sum) |
 | [0202-happy-number](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0349-intersection-of-two-arrays) |
+| [1796-second-largest-digit-in-a-string](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Two Pointers
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0539-minimum-time-difference](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/0539-minimum-time-difference) |
+| [1796-second-largest-digit-in-a-string](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/luckybehera6370-source/LeetCode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
